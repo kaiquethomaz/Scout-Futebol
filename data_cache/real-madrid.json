@@ -1,0 +1,26 @@
+{
+  "nome_time": "Real Madrid",
+  "nome_time_normalizado": "real madrid",
+  "salvo_em": 1777566221,
+  "clube": {
+    "nome": "Real Madrid",
+    "slug": "real-madrid",
+    "clube_id": "418",
+    "dominio": "https://www.transfermarkt.com"
+  },
+  "rumores": {
+    "time_usuario": "Real Madrid",
+    "url_time": "https://www.transfermarkt.com/real-madrid/kader/verein/418/saison_id/2026",
+    "contexto_clube": {
+      "idade_media_elenco": 25.8,
+      "market_value_total": null,
+      "transfer_record": null,
+      "squad_size": 28.0
+    },
+    "chegadas": [],
+    "saidas": [],
+    "descobertas": [],
+    "aviso_cache": null
+  },
+  "plantel": []
+}
